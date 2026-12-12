@@ -99,7 +99,7 @@
       const service = fd.get("service") || "";
       const msg = fd.get("message") || "";
       const wa =
-        "https://wa.me/972508128665?text=" +
+        "https://wa.me/972502031388?text=" +
         encodeURIComponent(
           "שלום שרה סקאלפ, שמי " + name + ". טלפון: " + phone + ". טיפול: " + service + ". " + msg
         );
@@ -128,7 +128,7 @@
       const text = encodeURIComponent(
         "שלום שרה סקאלפ, שמי " + (data.get("name") || "") + ". טלפון: " + (data.get("phone") || "") + ". טיפול: " + (data.get("service") || "") + ". " + (data.get("message") || "")
       );
-      window.open("https://wa.me/972508128665?text=" + text, "_blank");
+      window.open("https://wa.me/972502031388?text=" + text, "_blank");
     });
   });
 })();

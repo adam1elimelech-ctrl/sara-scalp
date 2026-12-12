@@ -3,9 +3,9 @@
 from pathlib import Path
 
 ROOT = Path(__file__).parent
-WA = "https://wa.me/972508128665"
-PHONE = "050-812-8665"
-TEL = "tel:+972508128665"
+WA = "https://wa.me/972502031388"
+PHONE = "050-203-1388"
+TEL = "tel:+972502031388"
 EMAIL = "mailto:sara@sarascalpjerusalem.com"
 MAP = "https://maps.google.com/?q=Hamor+1+Jerusalem"
 
@@ -211,7 +211,7 @@ def page(lang, slug, title, description, body):
     "@context":"https://schema.org",
     "@type":"MedicalBusiness",
     "name":"Sara Scalp Jerusalem",
-    "telephone":"+972-50-812-8665",
+    "telephone":"+972-50-203-1388",
     "email":"sara@sarascalpjerusalem.com",
     "address":{{"@type":"PostalAddress","streetAddress":"Hamor 1","addressLocality":"Jerusalem","addressCountry":"IL"}},
     "openingHours":["Su-Th 09:00-18:00","Fr 09:00-14:00"],
@@ -758,7 +758,7 @@ PAGES[("he", "faq.html")] = (
 
 PAGES[("he", "book.html")] = (
     "קביעת תור לקעקוע רפואי בירושלים | Sara Scalp",
-    "קבעו ייעוץ בהסוואת צלקות, SMP ועוד. המור 1 ירושלים, 050-812-8665.",
+    "קבעו ייעוץ בהסוואת צלקות, SMP ועוד. המור 1 ירושלים, 050-203-1388.",
     simple_page("he", "קביעת תור", "ייעוץ ראשון בלי התחייבות", [
         ("text", ["מלאו את הטופס ונפתח וואטסאפ עם הפרטים. אפשר גם להתקשר או להגיע לפי תיאום להמור 1, ירושלים."]),
         ("form", form_he),
@@ -772,7 +772,7 @@ PAGES[("he", "privacy.html")] = (
         ("text", [
             "הפרטים בטופס ובשיחת וואטסאפ משמשים לחזרה אליכם ולתיאום טיפול בלבד.",
             "תמונות לפני/אחרי עולות לאתר רק עם הסכמה מפורשת בכתב.",
-            "לא נמכור רשימות תפוצה. פניות: sara@sarascalpjerusalem.com או 050-812-8665.",
+            "לא נמכור רשימות תפוצה. פניות: sara@sarascalpjerusalem.com או 050-203-1388.",
         ]),
     ]),
 )
@@ -783,7 +783,7 @@ PAGES[("he", "accessibility.html")] = (
     simple_page("he", "הצהרת נגישות", "נגישות", [
         ("text", [
             "האתר נבנה עם HTML סמנטי, ניגודיות גבוהה, אפשרות לדלג לתוכן, וטקסט חלופי לתמונות.",
-            "נתקלתם בבעיה? כתבו או התקשרו ונחזור עם תיקון. 050-812-8665.",
+            "נתקלתם בבעיה? כתבו או התקשרו ונחזור עם תיקון. 050-203-1388.",
         ]),
     ]),
 )
@@ -966,7 +966,7 @@ PAGES[("en", "faq.html")] = (
 
 PAGES[("en", "book.html")] = (
     "Book a medical tattoo consult in Jerusalem | Sara Scalp",
-    "WhatsApp or call 050-812-8665. Hamor 1, Jerusalem.",
+    "WhatsApp or call 050-203-1388. Hamor 1, Jerusalem.",
     simple_page("en", "Book a visit", "No obligation first consult", [
         ("text", ["The form opens WhatsApp with your details. You can also call or visit Hamor 1 by appointment."]),
         ("form", form_en),
@@ -977,7 +977,7 @@ PAGES[("en", "privacy.html")] = (
     "Privacy | Sara Scalp",
     "How we handle enquiry details and photos.",
     simple_page("en", "Privacy", "Privacy", [
-        ("text", ["Form and WhatsApp details are used only to reply and book.", "Before/after photos go online only with written consent.", "Contact: sara@sarascalpjerusalem.com · 050-812-8665."]),
+        ("text", ["Form and WhatsApp details are used only to reply and book.", "Before/after photos go online only with written consent.", "Contact: sara@sarascalpjerusalem.com · 050-203-1388."]),
     ]),
 )
 
@@ -985,7 +985,7 @@ PAGES[("en", "accessibility.html")] = (
     "Accessibility | Sara Scalp",
     "Accessibility statement.",
     simple_page("en", "Accessibility", "Access", [
-        ("text", ["The site uses semantic HTML, skip links and image alt text. If something blocks you, call 050-812-8665."]),
+        ("text", ["The site uses semantic HTML, skip links and image alt text. If something blocks you, call 050-203-1388."]),
     ]),
 )
 

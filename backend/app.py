@@ -157,7 +157,7 @@ def create_lead():
         mail_notify(lead)
     except Exception as e:
         (ROOT / "mail-error.txt").write_text(str(e), encoding="utf-8")
-    wa = "https://wa.me/972508128665?text=" + (
+    wa = "https://wa.me/972502031388?text=" + (
         f"שלום שרה סקאלפ, שמי {name}. טלפון: {phone}. טיפול: {service}. "
         f"מועד: {slot_date} {slot_time}. {message}"
     ).replace(" ", "%20")
