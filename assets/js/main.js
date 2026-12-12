@@ -38,11 +38,28 @@
   const btn = document.querySelector("[data-menu]");
   const panel = document.querySelector("[data-panel]");
   if (btn && panel) {
-    btn.addEventListener("click", () => {
-      const open = panel.style.display === "block";
-      panel.style.display = open ? "none" : "block";
-      btn.setAttribute("aria-expanded", String(!open));
+    const setMenu = (open) => {
+      panel.classList.toggle("open", open);
+      document.body.classList.toggle("menu-open", open);
+      btn.setAttribute("aria-expanded", String(open));
+    };
+    btn.addEventListener("click", (e) => {
+      e.stopPropagation();
+      setMenu(!panel.classList.contains("open"));
     });
+    panel.addEventListener("click", (e) => {
+      if (e.target.closest("a")) setMenu(false);
+    });
+    document.addEventListener("click", (e) => {
+      if (panel.classList.contains("open") && !e.target.closest(".header")) setMenu(false);
+    });
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape") setMenu(false);
+    });
+    window.addEventListener("resize", () => {
+      if (window.innerWidth > 1100) setMenu(false);
+    });
+    window.addEventListener("pageshow", () => setMenu(false));
   }
 
   const api = window.SARA_API || "";
